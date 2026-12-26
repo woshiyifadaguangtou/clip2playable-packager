@@ -1,0 +1,35 @@
+{
+  "name": "clip2playable-packager",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit and compile HTML5 playable ads for AppLovin (MAX), Meta, Google App Campaigns (UAC), Unity Ads, Mintegral, and TikTok/Pangle with 0 warnings.",
+  "main": "lib/auditor.js",
+  "bin": {
+    "clip2playable-packager": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "playable-ads",
+    "html5-playable",
+    "mraid",
+    "applovin",
+    "meta-playable",
+    "google-uac",
+    "exitapi",
+    "unity-ads",
+    "mintegral",
+    "tiktok-pangle",
+    "mobile-ua"
+  ],
+  "homepage": "https://clip2playable.com/validator.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woshiyifadaguangtou/clip2playable-packager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/woshiyifadaguangtou/clip2playable-packager/issues"
+  },
+  "author": "Clip2Playable <hello@clip2playable.com> (https://clip2playable.com/)",
+  "license": "MIT"
+}
