@@ -25,7 +25,13 @@ Shipping a single "universal" playable bridge across ad networks triggers automa
 
 ## Quick Start
 
+Run directly via `npx` (zero install) or clone from GitHub:
+
 ```bash
+# Run with npx (zero dependencies)
+npx clip2playable-packager audit ./my-applovin-build.html --channel applovin
+
+# Or clone locally
 git clone https://github.com/woshiyifadaguangtou/clip2playable-packager.git
 cd clip2playable-packager
 ```
@@ -33,17 +39,17 @@ cd clip2playable-packager
 ### 1. Audit any existing HTML5 playable (CI-ready exit codes)
 ```bash
 # Audit against a specific ad network
-node bin/cli.js audit ./my-applovin-build.html --channel applovin
+npx clip2playable-packager audit ./my-applovin-build.html --channel applovin
 
 # Audit against all 6 ad networks at once
-node bin/cli.js audit ./my-playable.html
+npx clip2playable-packager audit ./my-playable.html
 ```
 
 ### 2. Compile 1 playable template into 6 compliant network builds
 Call `window.AdBridge.openStore()` on CTA click and place `__CHANNEL_HEAD_TAGS__` and `__CHANNEL_BRIDGE_JS__` placeholders in your HTML template, then run:
 
 ```bash
-node bin/cli.js pack ./template.html \
+npx clip2playable-packager pack ./template.html \
   --out ./dist \
   --slug goods_sort_pro \
   --ios "https://apps.apple.com/app/id123456789" \
